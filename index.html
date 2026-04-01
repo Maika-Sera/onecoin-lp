@@ -1,0 +1,622 @@
+<!DOCTYPE html>
+<html lang="ja">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>ワンコイン競合分析 | 自社の見え方と競合との差を500円で見える化</title>
+    <meta
+      name="description"
+      content="会社名・会社URL・メールアドレスだけで申し込み。公開情報ベースで、自社サイト・SNS・競合候補・検索上の見え方を整理した簡易診断レポートをメールでお届けします。"
+    />
+    <meta property="og:title" content="ワンコイン競合分析" />
+    <meta
+      property="og:description"
+      content="自社の見え方と競合との差を、ワンコインでわかりやすく整理。公開情報だけで始められる簡易診断レポートです。"
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/hero-coin.webp" />
+    <link rel="preload" href="assets/hero-coin.webp" as="image" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <!--
+      公開前に必ず差し替える項目
+      - [要差し替え] が付いた運営者情報
+      - form の action 属性
+      - support@example.com / sample.jp などの仮情報
+      - 納品時間や返金条件（実運用に合わせて調整）
+    -->
+
+    <div class="page-shell">
+      <header class="site-header">
+        <div class="container header-inner">
+          <a href="#top" class="brand-mark" aria-label="ワンコイン競合分析 トップへ">
+            <span class="brand-mark__coin">500</span>
+            <span class="brand-mark__text">
+              <strong>ワンコイン競合分析</strong>
+              <small>Competitive Snapshot</small>
+            </span>
+          </a>
+
+          <nav class="site-nav" aria-label="グローバルナビゲーション">
+            <a href="#features">できること</a>
+            <a href="#report">レポート例</a>
+            <a href="#pricing">料金</a>
+            <a href="#faq">FAQ</a>
+            <a href="#legal">運営情報</a>
+          </nav>
+
+          <a class="header-cta" href="#pricing">今すぐ試す</a>
+        </div>
+      </header>
+
+      <main id="top">
+        <section class="hero">
+          <div class="container hero-grid">
+            <div class="hero-copy">
+              <p class="eyebrow">公開情報だけで、まず現状把握</p>
+              <h1>
+                自社の見え方と競合との差を、<br />
+                <span>500円でわかりやすく整理。</span>
+              </h1>
+              <p class="hero-lead">
+                ワンコイン競合分析は、会社URLをもとに、
+                <strong>自社サイト・公開SNS・競合候補・検索上の見え方</strong>
+                を初期診断するサービスです。難しいマーケ用語ではなく、
+                <strong>「何が伝わっていて、何が埋もれているか」</strong>
+                を、経営者がすぐ読める形でメール納品します。
+              </p>
+
+              <div class="hero-badges" aria-label="サービスの特徴">
+                <span>ワンコイン 500円（税込）</span>
+                <span>公開情報ベース</span>
+                <span>最短24時間以内にメール送付</span>
+                <span>自動継続なし</span>
+              </div>
+
+              <div class="hero-actions">
+                <a class="button button--primary" href="#pricing">申し込みフォームへ</a>
+                <a class="button button--secondary" href="#trust">安心して試せる理由を見る</a>
+              </div>
+
+              <ul class="hero-points">
+                <li>会社名・会社URL・メールアドレスだけで申込</li>
+                <li>ログイン情報・社内データ・広告管理画面は不要</li>
+                <li>点数・比較・改善優先順位までひと目で把握</li>
+              </ul>
+            </div>
+
+            <div class="hero-visual">
+              <div class="hero-card">
+                <div class="hero-card__top">
+                  <span class="pill pill--blue">公開情報ベース</span>
+                  <span class="pill">売り込み前提ではない初期診断</span>
+                </div>
+                <img
+                  src="assets/hero-coin.webp"
+                  alt="ワンコイン競合分析のコインビジュアル"
+                  class="hero-card__image"
+                />
+                <div class="hero-card__stats">
+                  <article>
+                    <strong>総合点</strong>
+                    <span>直感的に把握</span>
+                  </article>
+                  <article>
+                    <strong>競合比較</strong>
+                    <span>候補抽出から整理</span>
+                  </article>
+                  <article>
+                    <strong>次の一手</strong>
+                    <span>まずやることを提示</span>
+                  </article>
+                </div>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="trust-strip">
+          <div class="container trust-strip__inner">
+            <div>
+              <strong>公開情報のみを使用</strong>
+              <p>競合の内部データや非公開情報は扱いません。</p>
+            </div>
+            <div>
+              <strong>単発購入・自動継続なし</strong>
+              <p>まず試すための初期診断に特化しています。</p>
+            </div>
+            <div>
+              <strong>高額支援の代替ではなく入口</strong>
+              <p>経営判断の材料づくりに使いやすい簡易レポートです。</p>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="features">
+          <div class="container">
+            <div class="section-heading">
+              <p class="eyebrow">このサービスでわかること</p>
+              <h2>「何を見ればいいかわからない」を、5つの視点で整理します。</h2>
+              <p>
+                サイト・SNS・検索・競合比較をバラバラに眺めるのではなく、
+                <strong>経営者が意思決定しやすい順番</strong>で見える化します。
+              </p>
+            </div>
+
+            <div class="feature-grid">
+              <article class="feature-card">
+                <span class="feature-card__number">01</span>
+                <h3>自社の現状把握</h3>
+                <ul>
+                  <li>何の会社か一目で伝わるか</li>
+                  <li>サービス内容と導線がわかりやすいか</li>
+                  <li>実績・事例・強み・口コミが揃っているか</li>
+                  <li>スマホで見た時の見やすさや導線</li>
+                </ul>
+              </article>
+
+              <article class="feature-card">
+                <span class="feature-card__number">02</span>
+                <h3>競合候補の洗い出し</h3>
+                <ul>
+                  <li>同業種・同商圏・近い見せ方の候補を整理</li>
+                  <li>SNSが強い会社 / 検索に強い会社を分類</li>
+                  <li>意識していなかった比較対象も発見</li>
+                  <li>Web上で並べて検討されやすい相手を把握</li>
+                </ul>
+              </article>
+
+              <article class="feature-card">
+                <span class="feature-card__number">03</span>
+                <h3>競合との比較</h3>
+                <ul>
+                  <li>発信頻度やテーマの違い</li>
+                  <li>事例・口コミ・CTAの見せ方の差</li>
+                  <li>自社が弱い点と、逆に勝っている点</li>
+                  <li>競合も実はできていないポイント</li>
+                </ul>
+              </article>
+
+              <article class="feature-card">
+                <span class="feature-card__number">04</span>
+                <h3>検索での見え方</h3>
+                <ul>
+                  <li>業種名・地域名・サービス名の伝わり方</li>
+                  <li>タイトルや見出しの基礎的な作り</li>
+                  <li>FAQ・事例・ブログ更新などの土台</li>
+                  <li>検索向けに弱い部分の把握</li>
+                </ul>
+              </article>
+
+              <article class="feature-card">
+                <span class="feature-card__number">05</span>
+                <h3>まずやることの提案</h3>
+                <ul>
+                  <li>最初にやるべきことを3つ前後に絞る</li>
+                  <li>今すぐ直せるもの / 後回しでよいものを整理</li>
+                  <li>1週間・1か月単位の行動に落とす</li>
+                  <li>予算ゼロでも動ける改善案も提示</li>
+                </ul>
+              </article>
+
+              <article class="feature-card">
+                <span class="feature-card__number">06</span>
+                <h3>点数・タイプ診断</h3>
+                <ul>
+                  <li>総合点と項目別点数で共有しやすい</li>
+                  <li>「投稿不足型」などのタイプ診断</li>
+                  <li>社内や外注先に話しやすい材料になる</li>
+                  <li>次回比較のベースとして使える</li>
+                </ul>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--accent">
+          <div class="container">
+            <div class="section-heading section-heading--center">
+              <p class="eyebrow">こんな方に向いています</p>
+              <h2>高いコンサルを入れる前に、まずは現状を整理したい方へ。</h2>
+            </div>
+
+            <div class="persona-grid">
+              <article class="persona-card">
+                <h3>忙しい社長・個人事業主</h3>
+                <p>
+                  マーケ担当がいなくても、何から直すべきかの当たりを短時間でつけたい。
+                </p>
+              </article>
+              <article class="persona-card">
+                <h3>小規模〜中小企業</h3>
+                <p>
+                  WebやSNSに力を入れるべきか迷っていて、まず比較材料を持ちたい。
+                </p>
+              </article>
+              <article class="persona-card">
+                <h3>制作・運用の前段階</h3>
+                <p>
+                  リニューアルや外注の前に、現状の弱点と優先順位を整理しておきたい。
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="report">
+          <div class="container report-layout">
+            <div class="report-copy">
+              <div class="section-heading">
+                <p class="eyebrow">レポートイメージ</p>
+                <h2>数字だけではなく、「なぜそう見えるか」まで言葉で返します。</h2>
+                <p>
+                  本サービスは、公開情報ベースの<strong>簡易診断</strong>です。
+                  精密な調査レポートというより、
+                  <strong>最初の一歩を決めるための経営者向けメモ</strong>として読めるように設計しています。
+                </p>
+              </div>
+
+              <div class="report-points">
+                <div>
+                  <strong>総合点・項目別点数</strong>
+                  <p>社内共有しやすいよう、感覚論ではなく軽い数値でも整理します。</p>
+                </div>
+                <div>
+                  <strong>競合平均との差の見立て</strong>
+                  <p>自社だけ見てもわかりにくい差分を、比較ベースで整理します。</p>
+                </div>
+                <div>
+                  <strong>次にやること</strong>
+                  <p>「今すぐ直す」「後回しでよい」を分けて、着手しやすくします。</p>
+                </div>
+              </div>
+            </div>
+
+            <aside class="sample-report" aria-label="レポートサンプル">
+              <div class="sample-report__header">
+                <span class="pill pill--blue">診断サンプル</span>
+                <strong>〇〇株式会社</strong>
+              </div>
+
+              <div class="sample-report__score">
+                <div>
+                  <span>総合点</span>
+                  <strong>68 / 100</strong>
+                </div>
+                <div>
+                  <span>タイプ診断</span>
+                  <strong>投稿不足型</strong>
+                </div>
+              </div>
+
+              <div class="sample-report__section">
+                <h3>見えている強み</h3>
+                <ul>
+                  <li>会社概要とサービス内容が比較的わかりやすい</li>
+                  <li>地域名×サービス名の訴求ができている</li>
+                  <li>実績の見せ方は競合より整理されている</li>
+                </ul>
+              </div>
+
+              <div class="sample-report__section">
+                <h3>埋もれている点</h3>
+                <ul>
+                  <li>問い合わせ導線が見つけづらい</li>
+                  <li>SNS更新頻度が低く、勢いが伝わりにくい</li>
+                  <li>FAQや事例ページが弱く、検索上で不利になりやすい</li>
+                </ul>
+              </div>
+
+              <div class="sample-report__section">
+                <h3>まずやること</h3>
+                <ol>
+                  <li>トップページのCTAを1つに絞る</li>
+                  <li>事例を3件追加し、問い合わせ近くに配置する</li>
+                  <li>SNSは週1回、テーマを絞って継続する</li>
+                </ol>
+              </div>
+            </aside>
+          </div>
+        </section>
+
+        <section class="section section--trust" id="trust">
+          <div class="container">
+            <div class="section-heading section-heading--center">
+              <p class="eyebrow">安心して試せる理由</p>
+              <h2>胡散臭く見えないよう、先に伝えておきたいことがあります。</h2>
+            </div>
+
+            <div class="trust-grid">
+              <article class="trust-card">
+                <h3>公開情報だけをもとに整理します</h3>
+                <p>
+                  会社サイトや公開SNSなど、第三者が見られる情報を整理するサービスです。
+                  非公開データやログイン情報、社内資料は不要です。
+                </p>
+              </article>
+              <article class="trust-card">
+                <h3>成果保証ではなく、初期診断です</h3>
+                <p>
+                  売上や集客の成果を保証するサービスではありません。
+                  現状把握と、次に動くための判断材料づくりに特化しています。
+                </p>
+              </article>
+              <article class="trust-card">
+                <h3>単発購入で、まず試せます</h3>
+                <p>
+                  自動継続課金はありません。ワンコインで一度試し、必要なら次の施策判断に使えます。
+                </p>
+              </article>
+              <article class="trust-card">
+                <h3>高額支援の押し売り前提ではありません</h3>
+                <p>
+                  本サービスは高額支援の代替ではなく、入口の整理用です。
+                  レポート単体でも使える前提で設計しています。
+                </p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--soft">
+          <div class="container">
+            <div class="section-heading section-heading--center">
+              <p class="eyebrow">ご利用の流れ</p>
+              <h2>申し込みはシンプルです。</h2>
+            </div>
+
+            <div class="steps">
+              <article class="step-card">
+                <span>STEP 1</span>
+                <h3>会社情報を入力</h3>
+                <p>会社名・会社URL・メールアドレスを入力します。</p>
+              </article>
+              <article class="step-card">
+                <span>STEP 2</span>
+                <h3>Stripeでお支払い</h3>
+                <p>安全な決済画面で、500円（税込）をお支払いいただきます。</p>
+              </article>
+              <article class="step-card">
+                <span>STEP 3</span>
+                <h3>自動で診断</h3>
+                <p>公開情報ベースで、自社と競合候補の見え方を整理します。</p>
+              </article>
+              <article class="step-card">
+                <span>STEP 4</span>
+                <h3>メールで受け取り</h3>
+                <p>診断結果と、まずやることをメールでお届けします。</p>
+              </article>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--pricing" id="pricing">
+          <div class="container pricing-layout">
+            <div class="pricing-copy">
+              <div class="section-heading">
+                <p class="eyebrow">料金と申込</p>
+                <h2>まずはワンコインで、外からの見え方を整理。</h2>
+                <p>
+                  「いきなり相談は重い」「何が弱いのかだけ先に知りたい」方向けの
+                  <strong>単発・簡易診断</strong>です。
+                </p>
+              </div>
+
+              <ul class="pricing-list">
+                <li>価格：<strong>500円（税込）</strong></li>
+                <li>納品形式：メール本文 / HTMLレポート想定</li>
+                <li>納品目安：決済完了後、<strong>最短24時間以内</strong></li>
+                <li>支払い方法：Stripe決済（クレジットカード等）</li>
+                <li>自動継続：なし</li>
+              </ul>
+
+              <div class="mini-note">
+                <strong>購入前のご確認</strong>
+                <p>
+                  本サービスは公開情報ベースの簡易診断です。広告アカウント内部データ、
+                  非公開SNS、売上データなどは対象外です。
+                </p>
+              </div>
+            </div>
+
+            <div class="purchase-card">
+              <div class="purchase-card__price">
+                <span>ONE COIN PRICE</span>
+                <strong>¥500</strong>
+                <small>税込 / 単発</small>
+              </div>
+
+              <form action="/create-checkout-session" method="post" class="purchase-form">
+                <label>
+                  会社名
+                  <input
+                    type="text"
+                    name="company_name"
+                    placeholder="例：〇〇株式会社"
+                    autocomplete="organization"
+                    required
+                  />
+                </label>
+                <label>
+                  会社URL
+                  <input
+                    type="url"
+                    name="company_url"
+                    placeholder="https://example.com"
+                    inputmode="url"
+                    required
+                  />
+                </label>
+                <label>
+                  メールアドレス
+                  <input
+                    type="email"
+                    name="email"
+                    placeholder="you@example.com"
+                    autocomplete="email"
+                    required
+                  />
+                </label>
+
+                <p class="form-note">
+                  送信後、Stripe の決済画面へ進みます。公開前に、フォーム送信先を実装に合わせて接続してください。
+                </p>
+
+                <button type="submit" class="button button--primary button--full">
+                  500円で申し込む
+                </button>
+              </form>
+
+              <div class="purchase-card__security">
+                <span>✓ 決済はStripe経由</span>
+                <span>✓ 自動継続なし</span>
+                <span>✓ 公開情報のみで診断</span>
+              </div>
+            </div>
+          </div>
+        </section>
+
+        <section class="section" id="faq">
+          <div class="container">
+            <div class="section-heading section-heading--center">
+              <p class="eyebrow">FAQ</p>
+              <h2>申し込み前によくある質問</h2>
+            </div>
+
+            <div class="faq-list">
+              <details>
+                <summary>何を入力すれば申し込めますか？</summary>
+                <p>
+                  基本は会社名・会社URL・メールアドレスのみです。公開されているSNSや関連情報が確認できる場合は、診断に反映します。
+                </p>
+              </details>
+              <details>
+                <summary>ログイン情報や管理画面の共有は必要ですか？</summary>
+                <p>
+                  いいえ。公開情報ベースの簡易診断のため、ID・パスワード・社内資料の共有は不要です。
+                </p>
+              </details>
+              <details>
+                <summary>競合の内部データまで調べるサービスですか？</summary>
+                <p>
+                  いいえ。競合の内部データや非公開情報は扱いません。第三者が閲覧できる公開情報をもとに比較のヒントを整理します。
+                </p>
+              </details>
+              <details>
+                <summary>どこまで正確ですか？</summary>
+                <p>
+                  本サービスは、経営者が最初の一歩を決めるための初期診断です。精密な市場調査やコンサルティングの代替ではありません。
+                </p>
+              </details>
+              <details>
+                <summary>返金はできますか？</summary>
+                <p>
+                  作業開始前であれば個別に対応可能です。レポート生成開始後・納品後の返金は原則お受けしていません。実際の運用に合わせて必ず表記を確定してください。
+                </p>
+              </details>
+              <details>
+                <summary>高額プランへの自動移行や継続課金はありますか？</summary>
+                <p>
+                  ありません。本ページの内容は単発のワンコイン診断です。自動継続課金はありません。
+                </p>
+              </details>
+            </div>
+          </div>
+        </section>
+
+        <section class="section section--legal" id="legal">
+          <div class="container legal-layout">
+            <div class="legal-copy">
+              <div class="policy-box">
+                <h3>プライバシーポリシー</h3>
+                <p>
+                  入力いただいた会社名・会社URL・メールアドレスは、診断レポートの作成、送付、
+                  お問い合わせ対応のために利用します。法令に基づく場合を除き、本人の同意なく第三者へ提供しません。
+                </p>
+                <p>
+                  <span class="placeholder">[要差し替え：保存期間・委託先・開示請求窓口など、実運用に合わせて補強してください]</span>
+                </p>
+              </div>
+            </div>
+
+            <div class="legal-card">
+              <h3>特定商取引法に基づく表記</h3>
+              <table>
+                <tbody>
+                  <tr>
+                    <th>販売事業者</th>
+                    <td><span class="placeholder">世良 真衣花</span></td>
+                  </tr>
+                  <tr>
+                    <th>運営責任者</th>
+                    <td><span class="placeholder">世良 真衣花</span></td>
+                  </tr>
+                  <tr>
+                    <th>所在地</th>
+                    <td><span class="placeholder">東京都品川区豊町1-4-9
+                    </span></td>
+                  </tr>
+                  <tr>
+                    <th>電話番号</th>
+                    <td><span class="placeholder">08093836216</span></td>
+                  </tr>
+                  <tr>
+                    <th>メールアドレス</th>
+                    <td><span class="placeholder">zhenyihuas@gmail.com</span></td>
+                  </tr>
+                  <tr>
+                    <th>販売価格</th>
+                    <td>500円（税込）</td>
+                  </tr>
+                  <tr>
+                    <th>商品代金以外の必要料金</th>
+                    <td>インターネット接続に必要な通信料等はお客様負担です。</td>
+                  </tr>
+                  <tr>
+                    <th>支払い方法</th>
+                    <td>Stripeによるオンライン決済</td>
+                  </tr>
+                  <tr>
+                    <th>支払い時期</th>
+                    <td>お申し込み時に決済</td>
+                  </tr>
+                  <tr>
+                    <th>提供時期</th>
+                    <td>決済完了後、最短24時間以内を目安にメールで納品</td>
+                  </tr>
+                  <tr>
+                    <th>返品・キャンセル</th>
+                    <td>
+                      作業開始前のキャンセルは個別対応。レポート生成開始後および納品後の返金は原則不可。
+                    </td>
+                  </tr>
+                  <tr>
+                    <th>提供条件</th>
+                    <td>公開情報をもとにした簡易診断レポートです。成果保証や詳細なコンサルティングは含みません。</td>
+                  </tr>
+                </tbody>
+              </table>
+            </div>
+          </div>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <div class="container footer-inner">
+          <div>
+            <strong>ワンコイン競合分析</strong>
+            <p>
+              自社の見え方と競合との差を、まずワンコインで整理するための初期診断サービス。
+            </p>
+          </div>
+          <div class="footer-links">
+            <a href="#pricing">申し込み</a>
+            <a href="#faq">FAQ</a>
+            <a href="#legal">特定商取引法に基づく表記</a>
+          </div>
+        </div>
+      </footer>
+    </div>
+  </body>
+</html>
